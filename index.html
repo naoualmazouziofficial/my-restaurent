@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الأمير - Restaurant Al-Amir</title>
+  <!-- خط عربي مزخرف -->
+  <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+  
+  <h1>أهلاً بكم في مطعمي</h1>
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #fdf8f2;
+      color: #333;
+      direction: rtl;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                  url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092') no-repeat center/cover;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    header h1 {
+      font-family: 'Scheherazade New', serif;
+      font-size: 3rem;
+      color: #f4d03f;
+      background: rgba(0,0,0,0.6);
+      padding: 15px 30px;
+      border: 2px solid #f4d03f;
+      border-radius: 15px;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #a0522d;
+      font-size: 2rem;
+      font-family: 'Scheherazade New', serif;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .dish {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .dish:hover {
+      transform: translateY(-8px);
+    }
+    .dish img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+    .dish h3 {
+      color: #a0522d;
+      margin-bottom: 10px;
+      font-family: 'Scheherazade New', serif;
+    }
+    .dish p {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+    .dish strong {
+      color: #d35400;
+      font-size: 1.1rem;
+    }
+    .qr {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .qr img {
+      width: 150px;
+      border: 3px solid #f4d03f;
+      border-radius: 10px;
+      padding: 5px;
+    }
+    footer {
+      background: #2c2c2c;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #f4d03f;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+       }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>مطعم الأمير – Restaurant Al-Amir</h1>
+  </header>
+
+  <section>
+    <h2>قائمتنا – Our Menu</h2>
+    <div class="menu">
+      <!-- أطعمة -->
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1604909052741-1c348b0e6df9" alt="Shawarma">
+        <h3>شاورما – Shawarma</h3>
+        <p>سندويتش لحم مشوي لذيذ <br> Delicious grilled meat sandwich</p>
+        <strong>290 ₺</strong>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1617196037304-bce6f92e4ec1" alt="Falafel">
+        <h3>فلافل – Falafel</h3>
+        <p>كرات حمص مقلية مقرمشة <br> Crispy fried chickpea balls</p>
+        <strong>80 ₺</strong>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1604908812794-6a7d1f8e3e42" alt="Kebab">
+        <h3>كباب مشكل – Mixed Kebab</h3>
+        <p>طبق لحم مشوي مع خضار <br> Grilled meat with vegetables</p>
+        <strong>450 ₺</strong>
+      </div>
+      <div class="dish">
+  <img src="https://images.unsplash.com/photo-1605478033655-9a4a39aea20c" alt="Mansaf">
+  <h3>منسف – Mansaf</h3>
+  <p>أرز مع لحم مطبوخ باللبن <br> Rice with lamb cooked in yogurt sauce</p>
+  <strong>320 ₺</strong>
+</div>
+
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1608756904919-23e9a98e65a8" alt="Maqlouba">
+  <h3>مقلوبة – Maqlouba</h3>
+  <p>أرز مع خضار ولحم مقلوب <br> Upside-down rice with vegetables and meat</p>
+  <strong>420₺</strong>
+</div>
+
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1606756790123-8e95f3d9e3f6" alt="Burger">
+  <h3>برجر – Burger</h3>
+  <p>سندويتش لحم مشوي مع جبن <br> Grilled beef burger with cheese</p>
+  <strong>180 ₺</strong>
+</div>
+
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1625945206983-3e5a7d8e6c1a" alt="Biryani">
+  <h3>برياني – Biryani</h3>
+  <p>أرز متبل مع الدجاج والخضار <br> Spiced rice with chicken and vegetables</p>
+  <strong>280 ₺</strong>
+</div>
+
+<!-- حلويات -->
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1617196037304-bce6f92e4ec1" alt="Kunafa">
+  <h3>كنافة – Kunafa</h3>
+  <p>حلوى الجبن مع القطر <br> Sweet cheese pastry with syrup</p>
+  <strong>135 ₺</strong>
+</div>
+
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1629970687560-bc7e2d2b2e62" alt="Baklava">
+  <h3>بقلاوة – Baklava</h3>
+  <p>فطائر بالجوز والعسل <br> Pastry with nuts and honey</p>
+  <strong>150 ₺</strong>
+</div>
+
+      <!-- مشروبات -->
+     <div class="dish">
+  <img src="https://images.unsplash.com/photo-1613470207897-5b0a3d2a7b86?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Orange Juice">
+  <h3>عصير برتقال – Orange Juice</h3>
+  <p>عصير برتقال طبيعي طازج <br> Fresh natural orange juice</p>
+  <strong>135 ₺</strong>
+</div>
+
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1600185365600-5f6e6e3468c5" alt="Coffee">
+        <h3>قهوة عربية – Arabic Coffee</h3>
+        <p>قهوة مع الهيل <br> Coffee with cardamom</p>
+        <strong>50 ₺</strong>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1565958011702-44a5e1d2f6dc" alt="Tea">
+        <h3>شاي – Tea</h3>
+        <p>شاي ساخن منعش <br> Hot refreshing tea</p>
+        <strong>35 ₺</strong>
+      </div>
+    </div>
+    <div class="dish">
+  <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03" alt="Cocktail">
+  <h3>كوكتيل فواكه – Fruit Cocktail</h3>
+  <p>عصير فواكه طازج <br> Fresh fruit cocktail</p>
+  <strong>140 ₺</strong>
+</div>
+
+<div class="dish">
+  <img src="https://images.unsplash.com/photo-1607083208493-97b728ab3b62" alt="Milkshake">
+  <h3>ميلك شيك – Milkshake</h3>
+  <p>مشروب مثلج بالحليب والنكهات <br> Chilled milk drink with flavors</p>
+  <strong>140 ₺</strong>
+</div>
+
+    <div class="qr">
+      <h3>📱 امسح الرمز لعرض القائمة الكاملة <br> Scan QR Code for full menu</h3>
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://exemple-menu.com" alt="QR Code">
+    </div>
+  </section>
+
+  <footer>
+    <p>📍 الفاتح، إسطنبول – Fatih, Istanbul</p>
+    <p>📞 واتساب – WhatsApp : <a href="https://wa.me/905xxxxxxxx">+905362072974</a></p>
+    <p>📸 إنستغرام – Instagram : <a href="https://instagram.com/restaurant.al.amir">@restaurant.al.amir</a></p>
+  </footer>
+
+</body>
+</html>
